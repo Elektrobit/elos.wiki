@@ -1,7 +1,7 @@
 # elos - event logging and management system
 
 ## Short overview
-<img src="https://gitext.elektrobitautomotive.com/storage/user/297/files/78d534e8-f197-4407-a052-4e5ecb513457" width=20% height=20% align="right">
+<img src="https://github.com/Elektrobit/elos/blob/main/elos/doc/source/_static/elos_blue.svg" width=20% height=20% align="right">
 <img src="https://gitext.elektrobitautomotive.com/storage/user/297/files/82a772fd-009e-40f0-b10d-fe95e232a2ba" width=20% height=20% align="left">
 
 elos is a tool to collect, store and publish various system events (i.e. syslogs, core dumps, measurements obtained from proc- and sys-fs, …) while providing easy access to the collected data.
